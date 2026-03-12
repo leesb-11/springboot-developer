@@ -6,8 +6,8 @@ import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-public class Hellowolrdcontroller {
-    @GetMapping("/test")
+public class Helloworldcontroller {
+    @GetMapping("/test1")
     public String hello() {
         return "Hello World";
     }
@@ -17,9 +17,18 @@ public class Hellowolrdcontroller {
         return new Student(firstName, lastName);
     }
 
-    //http://localhost/student/
+    //http://localhost/student/student/Saetbyeol/Lee
     @GetMapping("/student/{firstName}/{lastName}")
     public Student getStudent2(@PathVariable("firstName") String firstName, @PathVariable("lastName") String lastName){
         return new Student(firstName, lastName);
     }
+
+    // http://localhost:8080/hello?name=샛별
+    @GetMapping("/hello")
+    public String helloName(@RequestParam("name") String name) {
+        return "반갑습니다, " + name + "님!";
+    }
+
 }
+
+

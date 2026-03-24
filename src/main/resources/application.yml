@@ -7,4 +7,4 @@ spring:
         format_sql: true
     #라인 잘 맞게 적어라
     # 테이블 생성 후에 data.sql.실앻하기
-    defer-datasource-initialization: true
+    defer-datasource-initialization: false

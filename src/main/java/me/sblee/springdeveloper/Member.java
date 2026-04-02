@@ -27,4 +27,14 @@ public class Member {
         private Long id;
         @Column(name = "name", nullable = false)
         private String name;
+
+//      어노테이션 안 썼으면 이거는 내가 만들어줘야됐는데 자동으로 생성돼서 패스
+//        protected Member() {}
+//        public Member(Long id, String name) {this.id = id}
+        public void changeName(String name) {
+                this.name=name;
+        }
+
+        public Member(String name) { this.name = name; }
 }
+

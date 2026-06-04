@@ -5,7 +5,6 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import me.sblee.springdeveloper.dao.Article;
 
-
 @Getter
 @NoArgsConstructor //이거 되려면
 @AllArgsConstructor //이거 해야댐
@@ -17,4 +16,5 @@ public class AddArticleRequest {
         return Article.builder().title(title).content(content).build();
     }
 //  new AddArticleRequest("제목", "내용"); 생성자 없어서 이렇게 못 만든다
+//  new AddArticleRequest();
 }

@@ -15,10 +15,10 @@
         <div class="col-lg-8">
             <article>
                 <header class="mb-4">
-                    <input type="text" id="title" class="form-control" placeholder="제목" th:value="${article.title}">
+                    <input type="text" id="title" class="form-control" placeholder="title" th:value="${article.title}">
                 </header>
                 <section class="mb-5">
-                    <textarea id="content" class="form-control h-25" placeholder="내용" th:text="${article.content}"></textarea>
+                    <textarea id="content" class="form-control h-25" placeholder="content" th:text="${article.content}"></textarea>
                 </section>
                 <button th:if="${article.id} != null" id="modify-btn" type="button" class="btn btn-primary btn-sm">수정</button>
                 <button th:if="${article.id} == null" id="create-btn" type="button" class="btn btn-secondary btn-sm">등록</button>

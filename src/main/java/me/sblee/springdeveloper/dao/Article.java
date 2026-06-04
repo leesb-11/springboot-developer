@@ -15,17 +15,18 @@ import java.time.LocalDateTime;
 @NoArgsConstructor
 @EntityListeners(AuditingEntityListener.class)
 public class Article {
+
     /*
-        id(bigint, not null, primary key)
-        title (varchar(255), not null)
-        content (varchar
+    id (bigint, not null, primary key)
+    title (varchar(255), not null)
+    content (varchar(255), not null)
      */
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name="id", updatable=false)
+    @Column(name = "id", updatable = false)
     private Long id;
 
-    @Column(name = "title", nullable = false)//name 코드 볼 사람이 편하도록 추가한 것임
+    @Column(name = "title", nullable = false)
     private String title;
 
     @Column(name = "content", nullable = false)
@@ -33,12 +34,11 @@ public class Article {
 
     @CreatedDate
     @Column(name = "createdAt")
-    private LocalDateTime createAt;
+    private LocalDateTime createdAt;
 
     @LastModifiedDate
     @Column(name = "updatedAt")
     private LocalDateTime updatedAt;
-
 
     @Builder
     public Article(String title, String content) {
